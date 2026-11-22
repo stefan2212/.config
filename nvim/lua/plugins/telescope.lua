@@ -6,7 +6,9 @@
 return {
   "nvim-telescope/telescope.nvim",
   event = "VimEnter",
-  branch = "0.1.x",
+  -- (no `branch = "0.1.x"` pin anymore: that release calls
+  -- nvim-treesitter's removed `ft_to_lang` and crashes the previewer with
+  -- the `main` nvim-treesitter LazyVim uses)
   dependencies = {
     "nvim-lua/plenary.nvim",
     {
